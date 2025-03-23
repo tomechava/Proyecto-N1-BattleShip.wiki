@@ -53,17 +53,38 @@ Cerrar sockets y limpiar memoria.
 
 
 
-# 3️⃣ Estructura de Código en C/C++
+# 3️⃣ Estructura de Código en C++
 Para organizar el código, podríamos usar la siguiente estructura de archivos:
 
-📂 Servidor
+📂 server/
 
-├── server.c (Punto de entrada, configuración de sockets y manejo de clientes)
+├── 📂 include/        # Archivos de cabecera (.h)
 
-├── game_logic.c (Lógica del juego: tableros, turnos, validación de disparos)
+│   ├── server.h       # Declaraciones de funciones del servidor
 
-├── protocol.c (Gestión del protocolo de comunicación con los clientes)
+│   ├── game_logic.h   # Lógica del juego
 
-├── log_manager.c (Manejo de logs y registro de eventos del servidor)
+│   ├── protocol.h     # Protocolo de comunicación
 
-└── utils.c (Funciones auxiliares, validaciones, etc.)
+│   ├── log_manager.h  # Manejo de logs
+
+│   ├── utils.h        # Funciones auxiliares
+
+│
+
+├── 📂 src/            # Código fuente (.cpp)
+
+│   ├── server.cpp     # Configuración del servidor y gestión de conexiones
+
+│   ├── game_logic.cpp # Lógica del juego
+
+│   ├── protocol.cpp   # Envío y recepción de mensajes
+
+│   ├── log_manager.cpp # Manejo de logs
+
+│   ├── utils.cpp      # Funciones auxiliares
+
+│
+
+├── Makefile           # Para compilar el proyecto
+
