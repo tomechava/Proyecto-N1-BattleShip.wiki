@@ -88,3 +88,52 @@ Para organizar el código, podríamos usar la siguiente estructura de archivos:
 
 ├── Makefile           # Para compilar el proyecto
 
+
+
+***
+
+# 📁 Archivos y Responsabilidades
+
+## ✅ server.h / server.cpp
+
+* Acepta conexiones TCP.
+
+* Maneja la lista de espera de jugadores (waitingClients).
+
+* Crea un hilo por cliente (handleClient()).
+
+* Cuando hay 2 clientes, los empareja y lanza una sala (Room).
+
+## ✅ room.h / room.cpp
+
+* Representa una sala de juego con 2 jugadores.
+
+* Lanza un hilo por jugador usando handleClientMessages().
+
+* Envía mensajes iniciales a cada cliente para comenzar.
+
+## ✅ client_handler.h / client_handler.cpp
+
+* Lee mensajes del cliente (con recv()).
+
+* Usa el protocolo para interpretar el tipo de mensaje.
+
+* Devuelve una respuesta según el tipo (REGISTER, FIRE, etc).
+
+* Cierra el socket cuando el cliente se desconecta.
+
+## ✅ protocol.h / protocol.cpp
+
+* Define el enum class MessageType (comandos del juego).
+
+* Convierte entre string ↔ MessageType.
+
+* parseMessage("FIRE|B4") → ProtocolMessage
+
+* createMessage(type, data) → "FIRE|B4"
+
+## ✅ utils.h / utils.cpp
+
+* Define CLOSE_SOCKET según plataforma (Windows/Linux).
+
+* Función logWithTimestamp() para imprimir logs con hora.
