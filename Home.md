@@ -9,7 +9,7 @@ Donec cursus quam elit, vitae consequat ipsum ornare vel. Praesent justo diam, f
 ## Arquitectura
 ## Diagramas UML
 ### Server:
-[SERVERU_UML](https://github.com/user-attachments/assets/de5ae356-e49a-43f5-a88a-894a305dfce1)
+![SERVER_UML](https://github.com/user-attachments/assets/de5ae356-e49a-43f5-a88a-894a305dfce1)
 
 ### Client:
 
