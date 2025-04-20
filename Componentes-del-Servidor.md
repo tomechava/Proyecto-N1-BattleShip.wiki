@@ -62,11 +62,9 @@ Para organizar el código, podríamos usar la siguiente estructura de archivos:
 
 │   ├── server.h       # Declaraciones de funciones del servidor
 
-│   ├── game_logic.h   # Lógica del juego
+│   ├── client_handler.h   # Manejo de conexiones de clientes
 
 │   ├── protocol.h     # Protocolo de comunicación
-
-│   ├── log_manager.h  # Manejo de logs
 
 │   ├── utils.h        # Funciones auxiliares
 
@@ -76,17 +74,13 @@ Para organizar el código, podríamos usar la siguiente estructura de archivos:
 
 │   ├── server.cpp     # Configuración del servidor y gestión de conexiones
 
-│   ├── game_logic.cpp # Lógica del juego
+│   ├── client_handler.cpp   # Manejo de conexiones de clientes
 
 │   ├── protocol.cpp   # Envío y recepción de mensajes
-
-│   ├── log_manager.cpp # Manejo de logs
 
 │   ├── utils.cpp      # Funciones auxiliares
 
 │
-
-├── Makefile           # Para compilar el proyecto
 
 
 
