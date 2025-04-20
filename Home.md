@@ -6,7 +6,6 @@ Donec cursus quam elit, vitae consequat ipsum ornare vel. Praesent justo diam, f
 
 
 # DESARROLLO
-## Arquitectura
 ## Diagramas UML
 ### Server:
 ![SERVER_UML](https://github.com/user-attachments/assets/97f33d6a-9d40-4dda-b81a-b25b774ee9c4)
