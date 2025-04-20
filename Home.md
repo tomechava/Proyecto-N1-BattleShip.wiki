@@ -1,1 +1,22 @@
-Welcome to the Proyecto-N1-BattleShip wiki!
+# INTRODUCCIÓN
+## Sobre el proyecto
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean eu gravida arcu. Cras eget sollicitudin massa. Nam venenatis lorem id risus malesuada semper. Nunc ac nisl tristique, facilisis lacus eget, cursus purus. Etiam ac augue eget nibh elementum fringilla. Vivamus id imperdiet risus. Quisque velit tellus, lacinia id sollicitudin id, blandit sit amet elit. Morbi rutrum ultricies vehicula. Nam sollicitudin lacus ut sapien malesuada, vitae imperdiet urna cursus. Mauris erat nisl, varius ut neque sed, faucibus tempor felis. Aenean egestas metus at erat viverra viverra.
+
+Donec cursus quam elit, vitae consequat ipsum ornare vel. Praesent justo diam, finibus a scelerisque in, sollicitudin sit amet sapien. Aenean tincidunt, erat et rhoncus iaculis, enim ex posuere neque, consequat fringilla nisl est in libero. Nam id vehicula enim. Nam nisi nulla, bibendum non congue non, accumsan sit amet nulla. Donec sit amet condimentum nisi. Nullam consectetur augue eu sapien posuere rutrum. Vestibulum quis lacinia ligula, semper sodales nibh.
+
+
+# DESARROLLO
+## Arquitectura
+## Diagramas UML
+### Server:
+[SERVERU_UML](https://github.com/user-attachments/assets/de5ae356-e49a-43f5-a88a-894a305dfce1)
+
+### Client:
+
+
+# ASPECTOS LOGRADOS Y NO LOGRADOS
+
+# CONCLUSIONES
+
+# REFERENCIAS
+
