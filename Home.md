@@ -1,9 +1,6 @@
 # INTRODUCCIÓN
 ## Sobre el proyecto
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean eu gravida arcu. Cras eget sollicitudin massa. Nam venenatis lorem id risus malesuada semper. Nunc ac nisl tristique, facilisis lacus eget, cursus purus. Etiam ac augue eget nibh elementum fringilla. Vivamus id imperdiet risus. Quisque velit tellus, lacinia id sollicitudin id, blandit sit amet elit. Morbi rutrum ultricies vehicula. Nam sollicitudin lacus ut sapien malesuada, vitae imperdiet urna cursus. Mauris erat nisl, varius ut neque sed, faucibus tempor felis. Aenean egestas metus at erat viverra viverra.
-
-Donec cursus quam elit, vitae consequat ipsum ornare vel. Praesent justo diam, finibus a scelerisque in, sollicitudin sit amet sapien. Aenean tincidunt, erat et rhoncus iaculis, enim ex posuere neque, consequat fringilla nisl est in libero. Nam id vehicula enim. Nam nisi nulla, bibendum non congue non, accumsan sit amet nulla. Donec sit amet condimentum nisi. Nullam consectetur augue eu sapien posuere rutrum. Vestibulum quis lacinia ligula, semper sodales nibh.
-
+Este proyecto consiste en la implementación del clásico juego de Batalla Naval en una arquitectura cliente-servidor. El servidor está desarrollado en C++ utilizando sockets TCP para permitir la conexión simultánea de múltiples clientes, mientras que el cliente está construido en Python con una interfaz por consola. El objetivo principal fue permitir partidas en línea entre dos jugadores, gestionando la colocación de barcos, los turnos de juego y la validación de disparos a través de un protocolo de comunicación personalizado. Además, se buscó diseñar una estructura modular, robusta y extensible, aplicando principios de concurrencia, sincronización y comunicación en red.
 
 # DESARROLLO
 ## Diagramas UML
