@@ -8,10 +8,10 @@ Donec cursus quam elit, vitae consequat ipsum ornare vel. Praesent justo diam, f
 # DESARROLLO
 ## Arquitectura
 ## Diagramas UML
-Server:
+### Server:
 ![SERVER_UML](https://github.com/user-attachments/assets/97f33d6a-9d40-4dda-b81a-b25b774ee9c4)
 
-Client:
+### Client:
 ![CLIENT_UML](https://github.com/user-attachments/assets/2115058b-544f-468a-9c04-11e3f6291d62)
 
 ### Diagrama de secuencia UML
